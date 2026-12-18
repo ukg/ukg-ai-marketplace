@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ukg",
+  "description": "UKG Public Plugins for Claude",
+  "owner": {
+    "name": "UKG",
+    "url": "https://www.ukg.com"
+  },
+  "plugins": [
+    {
+      "name": "ukg-bryte",
+      "displayName": "UKG Anywhere",
+      "description": "UKG Anywhere for Claude — Bring your HR and workforce data into Claude via the UKG MCP server. Skills: UKG Directory (employee directory, employment details, work location, and org charts), Time Off & Accruals (balances, time-off requests, and accrual history), Employee Pay Statement (pay statements, earnings, deductions, and taxes), and Search Documents (answers from your company's policies and published documents). To purchase UKG Anywhere, UKG customer administrators can request purchase information at https://www.ukg.com/claude or contact their UKG Account Manager to inquire about purchasing UKG Anywhere.",
+      "category": "productivity",
+      "keywords": [
+        "ukg",
+        "ukg-pro",
+        "ukg-bryte",
+        "ukg-anywhere",
+        "hr",
+        "hcm",
+        "hris",
+        "people-operations",
+        "workforce-management",
+        "employee-self-service",
+        "manager-self-service",
+        "employee-directory",
+        "org-structure",
+        "directory",
+        "org-chart",
+        "time-off",
+        "accruals",
+        "pay-statements",
+        "paycheck",
+        "pay-stub",
+        "earnings",
+        "deductions",
+        "company-policies",
+        "company-documents",
+        "policies",
+        "handbook",
+        "documents",
+        "workforce"
+      ],
+      "source": "./"
+    }
+  ]
+}

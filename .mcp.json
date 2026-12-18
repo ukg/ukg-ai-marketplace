@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "UKG Anywhere": {
+      "type": "http",
+      "url": "",
+      "oauth": {
+        "callbackPort": 8080
+      }
+    }
+  }
+}
